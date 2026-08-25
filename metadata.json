@@ -1,0 +1,6 @@
+{
+  "name": "SKILL NOVA",
+  "description": "Academic skill development application with daily 15-question challenges in Aptitude, English Communication, and Programming, leaderboards, and streak tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

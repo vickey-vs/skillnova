@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Dark circular background -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M32,4 A28,28 0 1,1 31.9,4 Z" />
+    <!-- Gradient multi-colored outer ring arc segments -->
+    <!-- Green arc (left) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M11,32 A21,21 0 0,1 32,11"
+        android:strokeColor="#22C55E"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round" />
+    <!-- Blue arc (bottom/right) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M32,53 A21,21 0 0,1 11,32"
+        android:strokeColor="#0284C7"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round" />
+    <!-- Yellow/Orange arc (top/right) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M32,11 A21,21 0 0,1 53,32"
+        android:strokeColor="#EAB308"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M53,32 A21,21 0 0,1 32,53"
+        android:strokeColor="#F97316"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round" />
+    
+    <!-- User Head -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,20 A6,6 0 1,1 31.9,20 Z" />
+    <!-- User Body / Shoulders -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22,44 C22,37 26.5,34 32,34 C37.5,34 42,37 42,44 Z" />
+</vector>

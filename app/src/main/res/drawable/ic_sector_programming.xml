@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <!-- Programming Sector Green Book with '</>' -->
+    <path
+        android:fillColor="#16A34A"
+        android:pathData="M14,10 C14,6.7 16.7,4 20,4 L56,4 C60.4,4 64,7.6 64,12 L64,58 C64,62.4 60.4,66 56,66 L20,66 C16.7,66 14,63.3 14,60 Z" />
+    <!-- White Page Layer -->
+    <path
+        android:fillColor="#DCFCE7"
+        android:pathData="M14,56 L56,56 C58.2,56 60,57.8 60,60 C60,62.2 58.2,64 56,64 L14,64 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M16,58 L54,58 C55.1,58 56,58.9 56,60 C56,61.1 55.1,62 54,62 L16,62 Z" />
+    <!-- Code symbol '</>' in Center -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M27,26 L19,34 L27,42 M51,26 L59,34 L51,42 M43,23 L35,45"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

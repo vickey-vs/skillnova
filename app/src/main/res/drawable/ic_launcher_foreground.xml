@@ -1,0 +1,85 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.75"
+        android:scaleY="0.75"
+        android:translateX="13.5"
+        android:translateY="13.5">
+        
+        <!-- Open Book Base -->
+        <path
+            android:fillColor="#003566"
+            android:pathData="M18,72 C18,72 32,66 54,72 C76,66 90,72 90,72 L88,88 C88,88 74,82 54,88 C34,82 20,88 20,88 Z" />
+        
+        <!-- White Page Wings -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M22,70 C36,65 52,69 53,70 L53,82 C37,81 24,84 24,84 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M86,70 C72,65 56,69 55,70 L55,82 C71,81 84,84 84,84 Z" />
+
+        <!-- Gold Book Bookmark Ribbon -->
+        <path
+            android:fillColor="#FFB703"
+            android:pathData="M51,84 L57,84 L54,92 Z" />
+
+        <!-- Left Sector: Programming (Green Card / Book) -->
+        <path
+            android:fillColor="#22C55E"
+            android:pathData="M24,40 C24,36 28,34 32,34 L44,36 C46,36 48,38 48,42 L48,70 C48,70 36,66 24,70 Z" />
+        <!-- Code symbol </ > on green card -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M31,52 L28,55 L31,58 M41,52 L44,55 L41,58 M37,50 L35,60"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="1.8"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+
+        <!-- Right Sector: English / Vocabulary (Orange Card / Book) -->
+        <path
+            android:fillColor="#FB8500"
+            android:pathData="M60,36 L72,34 C76,34 80,36 80,40 L80,70 C68,66 60,70 60,70 L60,42 C60,38 62,36 64,36" />
+        <!-- Letters 'Aa' on orange card -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M68,58 L71,49 L74,58 M69,55 L73,55 M76,54 C76,52 79,52 79,55 L79,58 M76,56 L79,56"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="1.5"
+            android:strokeLineCap="round" />
+
+        <!-- Center Sector: Aptitude (Blue Card / Book) - Elevated -->
+        <path
+            android:fillColor="#0077B6"
+            android:pathData="M42,28 C42,25 46,24 54,24 C62,24 66,25 66,28 L66,66 C58,63 50,63 42,66 Z" />
+        <!-- Lightbulb Brain Icon on Center Card -->
+        <path
+            android:fillColor="#90E0EF"
+            android:pathData="M54,34 C50,34 47,37 47,41 C47,44 49,46 51,48 L51,51 L57,51 L57,48 C59,46 61,44 61,41 C61,37 58,34 54,34 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M52,52 L56,52 L55,54 L53,54 Z" />
+
+        <!-- Graduation Cap on Top -->
+        <path
+            android:fillColor="#03045E"
+            android:pathData="M54,12 L78,22 L54,30 L30,22 Z" />
+        <path
+            android:fillColor="#023E8A"
+            android:pathData="M38,25.5 L38,32 C38,36 45,39 54,39 C63,39 70,36 70,32 L70,25.5 L54,31.5 Z" />
+        <!-- Gold Tassel -->
+        <path
+            android:fillColor="#FFB703"
+            android:pathData="M54,21 C54,21 72,24 74,32 L73,36 L76,36 L75,32 Z" />
+        <path
+            android:fillColor="#FFD166"
+            android:pathData="M72.5,35 L76.5,35 L75.5,41 L73.5,41 Z" />
+    </group>
+</vector>
+

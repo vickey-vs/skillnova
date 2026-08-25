@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <!-- English / Vocabulary Sector Orange Book with 'Aa' -->
+    <path
+        android:fillColor="#FB8500"
+        android:pathData="M14,10 C14,6.7 16.7,4 20,4 L56,4 C60.4,4 64,7.6 64,12 L64,58 C64,62.4 60.4,66 56,66 L20,66 C16.7,66 14,63.3 14,60 Z" />
+    <!-- White Page Layer -->
+    <path
+        android:fillColor="#FFE8D6"
+        android:pathData="M14,56 L56,56 C58.2,56 60,57.8 60,60 C60,62.2 58.2,64 56,64 L14,64 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M16,58 L54,58 C55.1,58 56,58.9 56,60 C56,61.1 55.1,62 54,62 L16,62 Z" />
+    <!-- Letters 'Aa' in Center -->
+    <!-- Capital 'A' -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,44 L32,20 L40,44 M26.5,36 L37.5,36"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Lowercase 'a' -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M44,36 C44,30 52,29 52,35 L52,44 M44,37 C44,43 52,43 52,38"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

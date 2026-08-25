@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <!-- Aptitude Sector Blue Book with Brain Lightbulb -->
+    <path
+        android:fillColor="#0284C7"
+        android:pathData="M14,10 C14,6.7 16.7,4 20,4 L56,4 C60.4,4 64,7.6 64,12 L64,58 C64,62.4 60.4,66 56,66 L20,66 C16.7,66 14,63.3 14,60 Z" />
+    <!-- White Page Layer / Shadow -->
+    <path
+        android:fillColor="#BAE6FD"
+        android:pathData="M14,56 L56,56 C58.2,56 60,57.8 60,60 C60,62.2 58.2,64 56,64 L14,64 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M16,58 L54,58 C55.1,58 56,58.9 56,60 C56,61.1 55.1,62 54,62 L16,62 Z" />
+    <!-- Brain Lightbulb in Center -->
+    <!-- Bulb Outline -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M36,18 C29.4,18 24,23.4 24,30 C24,34.2 26.2,37.8 29.5,39.9 L29.5,45 C29.5,46.1 30.4,47 31.5,47 L40.5,47 C41.6,47 42.5,46.1 42.5,45 L42.5,39.9 C45.8,37.8 48,34.2 48,30 C48,23.4 42.6,18 36,18 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Bulb Base Filament Lines -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M32,50 L40,50 M34,53 L38,53"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round" />
+    <!-- Brain Sulci detail inside bulb -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M36,22 L36,36 M31,25 C33,27 33,31 31,33 M41,25 C39,27 39,31 41,33"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+</vector>
